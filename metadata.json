@@ -1,0 +1,7 @@
+{
+  "name": "Copy of JoyCoach Ops: Real-time AEO Assistant",
+  "description": "A specialized tool for LG U+ content marketers to generate high-quality, AI-search optimized (AEO) blog content with real-time voice coaching and search grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
